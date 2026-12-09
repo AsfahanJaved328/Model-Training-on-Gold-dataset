@@ -4,8 +4,8 @@
 
 ```
   run_date asset  data_date  vol_persist_pct  vol_ewma_pct  vol_garch_pct  vol_har_pct  vol_ens_pct  ens_ann_vol_pct  var95_1d_pct  var99_1d_pct  above_sma200  invvol_weight
-2026-12-08  GOLD 2026-12-07           1.3588        1.9066         1.8110       1.7310       1.8176            28.85        -3.202        -5.633             0          0.717
-2026-12-08   BTC 2026-12-07           9.3660        5.0203         5.2764       4.1617       4.8430            92.53        -9.132       -15.467             0          0.283
+2026-12-09  GOLD 2026-12-08           1.2842        1.8502         1.7592       1.6877        1.767            28.05        -3.107        -5.467             0          0.716
+2026-12-09   BTC 2026-12-08           7.9838        4.8677         5.0740       4.1505        4.714            90.06        -8.854       -14.997             0          0.284
 ```
 
 ## Out-of-sample evaluation (matured forecasts)
@@ -16,9 +16,9 @@
 - Ensemble better than persist: one-sided p=0.161 (non-overlapping n=9)
 - VaR95 violations 8/42 (19.0% vs 5%), binomial p=0.001
 - status: monitoring only (need 120 matured forecasts, have 42)
-### GOLD (N=31)
-- mean QLIKE (lower is better): persist 0.595, ewma 0.490, garch 0.530, har 0.501, ens 0.501
+### GOLD (N=32)
+- mean QLIKE (lower is better): persist 0.583, ewma 0.485, garch 0.521, har 0.491, ens 0.493
 - Ensemble better than ewma: one-sided p=0.813 (non-overlapping n=7)
 - Ensemble better than persist: one-sided p=0.809 (non-overlapping n=7)
-- VaR95 violations 5/31 (16.1% vs 5%), binomial p=0.018
-- status: monitoring only (need 120 matured forecasts, have 31)
+- VaR95 violations 5/32 (15.6% vs 5%), binomial p=0.020
+- status: monitoring only (need 120 matured forecasts, have 32)
