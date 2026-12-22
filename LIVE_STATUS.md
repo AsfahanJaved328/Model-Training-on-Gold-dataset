@@ -4,21 +4,21 @@
 
 ```
   run_date asset  data_date  vol_persist_pct  vol_ewma_pct  vol_garch_pct  vol_har_pct  vol_ens_pct  ens_ann_vol_pct  var95_1d_pct  var99_1d_pct  above_sma200  invvol_weight
-2026-12-19  GOLD 2026-12-18           2.0083        1.8079         1.7263       1.7890       1.7747            28.17        -3.037        -5.343             0          0.699
-2026-12-21   BTC 2026-12-19           2.3082        4.1670         4.3820       3.8919       4.1518            79.32        -7.669       -12.990             0          0.309
+2026-12-22   BTC 2026-12-20           1.8942        4.0540         4.2741       3.7610       4.0352            77.09        -7.463       -12.640             0          0.311
+2026-12-22  GOLD 2026-12-21           1.9681        1.7753         1.6949       1.7654       1.7455            27.71        -2.982        -5.246             0          0.689
 ```
 
 ## Out-of-sample evaluation (matured forecasts)
 
-### BTC (N=53)
-- mean QLIKE (lower is better): persist 8.541, ewma 1.468, garch 1.087, har 1.323, ens 1.254
+### BTC (N=54)
+- mean QLIKE (lower is better): persist 8.385, ewma 1.459, garch 1.086, har 1.311, ens 1.247
 - Ensemble better than ewma: one-sided p=0.104 (non-overlapping n=11)
 - Ensemble better than persist: one-sided p=0.157 (non-overlapping n=11)
-- VaR95 violations 8/53 (15.1% vs 5%), binomial p=0.005
-- status: monitoring only (need 120 matured forecasts, have 53)
-### GOLD (N=39)
-- mean QLIKE (lower is better): persist 0.793, ewma 0.490, garch 0.513, har 0.480, ens 0.490
+- VaR95 violations 8/54 (14.8% vs 5%), binomial p=0.005
+- status: monitoring only (need 120 matured forecasts, have 54)
+### GOLD (N=40)
+- mean QLIKE (lower is better): persist 0.820, ewma 0.479, garch 0.502, har 0.469, ens 0.479
 - Ensemble better than ewma: one-sided p=0.727 (non-overlapping n=8)
 - Ensemble better than persist: one-sided p=0.889 (non-overlapping n=8)
-- VaR95 violations 5/39 (12.8% vs 5%), binomial p=0.044
-- status: monitoring only (need 120 matured forecasts, have 39)
+- VaR95 violations 5/40 (12.5% vs 5%), binomial p=0.048
+- status: monitoring only (need 120 matured forecasts, have 40)
